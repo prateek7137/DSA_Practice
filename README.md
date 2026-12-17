@@ -144,6 +144,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [3718-smallest-missing-multiple-of-k](https://github.com/prateek7137/DSA_Practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prateek7137/DSA_Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/prateek7137/DSA_Practice/tree/master/3731-find-missing-elements) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prateek7137/DSA_Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/prateek7137/DSA_Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/prateek7137/DSA_Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/prateek7137/DSA_Practice/tree/master/3875-construct-uniform-parity-array-i) |
@@ -442,6 +443,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [3524-find-x-value-of-array-i](https://github.com/prateek7137/DSA_Practice/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/prateek7137/DSA_Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/prateek7137/DSA_Practice/tree/master/3620-network-recovery-pathways) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prateek7137/DSA_Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prateek7137/DSA_Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Graph Theory
 |  |
