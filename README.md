@@ -149,6 +149,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [3731-find-missing-elements](https://github.com/prateek7137/DSA_Practice/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prateek7137/DSA_Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/prateek7137/DSA_Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/prateek7137/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/prateek7137/DSA_Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/prateek7137/DSA_Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/prateek7137/DSA_Practice/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -655,6 +656,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/prateek7137/DSA_Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prateek7137/DSA_Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/prateek7137/DSA_Practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/prateek7137/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/prateek7137/DSA_Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/prateek7137/DSA_Practice/tree/master/3886-sum-of-sortable-integers) |
 ## Matrix
@@ -794,6 +796,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [3718-smallest-missing-multiple-of-k](https://github.com/prateek7137/DSA_Practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/prateek7137/DSA_Practice/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/prateek7137/DSA_Practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/prateek7137/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -890,6 +893,7 @@ Prateek's LIVE Repo for tracking his DSA Practice.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prateek7137/DSA_Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prateek7137/DSA_Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/prateek7137/DSA_Practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/prateek7137/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/prateek7137/DSA_Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
